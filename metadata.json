@@ -1,0 +1,5 @@
+{
+  "name": "Tuition Tracker",
+  "description": "A web application for teachers to manage and track student tuition fees across different academic sessions. It includes a dashboard for monitoring payment statistics and a section for setting up payment information.",
+  "requestFramePermissions": []
+}
